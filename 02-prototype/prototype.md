@@ -4,9 +4,7 @@
 
 ## Prototype link
 
-[Pre-meeting briefing prototype (Claude artifact)](https://claude.ai/artifact/93JjgkXAZCFz79ZuGEK4U5)
-
-Note: this link is private to the owner until it is shared. It uses sample data only.
+[Pre-meeting briefing prototype](https://claude.ai/artifact/93JjgkXAZCFz79ZuGEK4U5)
 
 _____
 
