@@ -48,7 +48,7 @@ Saving anything is the PM's decision.
 Without asking:
 - Read the named channel, and the notes and agenda doc the PM provided.
 - Rank, draft, and label findings with source and confidence.
-- Flag sources older than 5 days as possibly stale.
+- Flag sources older than 14 days as possibly stale.
 
 Asks the PM first:
 - Any write, post, or share, inside or outside the team.
